@@ -8,7 +8,7 @@ carefully, then writes the single line for the judge.
 from pathlib import Path
 
 DREAM_REPORT = "My dream froze on a loading screen,"
-TECHNICAL_DEFENSE = "so technically I was awake in another tab."
+TECHNICAL_DEFENSE = "so technically I was awake, just in another tab."
 
 EXCUSE_LINE = f"{DREAM_REPORT} {TECHNICAL_DEFENSE}"
 LIMIT = 120
